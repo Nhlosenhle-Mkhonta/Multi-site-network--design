@@ -1,4 +1,3 @@
-Of course! Here is a professional `README.md` file for your GitHub repository based on your project documentation. This will effectively showcase your work to potential employers and collaborators.
 
 ---
 
